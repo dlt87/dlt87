@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there, I'm David 👋
 
 <!--
 **dlt87/dlt87** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+🧬 I'm a Biomedical Engineering student at The University of British Columbia (UBC), and I enjoy building embedded systems, hardware-software projects, and human-centered accessible technology.
+
+🎶 I also have a keen interest in all things music-related!
+
+### 📫 How to reach me:
+- [LinkedIn](https://www.linkedin.com/in/davidting1)
+- [Email](mailto:davidt8745@gmail.com)
